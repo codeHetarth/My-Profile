@@ -11,7 +11,7 @@
   <title>Hetarth Modi - Portfolio</title>
   <link rel="icon" href="index_Logo.png" type="image/png" />
   <link rel="preload" href="fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="index.css?v=20261110g" />
+  <link rel="stylesheet" href="index.css?v=20261204d" />
 </head>
 <body>
   <div class="world" aria-hidden="true">
@@ -267,13 +267,20 @@
             <div class="work-grid">
               <article class="project">
                 <div class="num">01</div>
-                <h3>Charcoal</h3>
-                <p>Note taking Markdown Web Application.</p>
+                <h3>RaOne</h3>
+                <p>Python macOS desktop assistant. November 2026 — Present.</p>
+                <div class="tags">Tech · Desktop Application</div>
+                <button type="button" class="more" data-project="raone">Read More →</button>
+              </article>
+              <article class="project">
+                <div class="num">02</div>
+                <h3>Charcoalnotes</h3>
+                <p>Full-stack Markdown notes application. July 2026 — Present.</p>
                 <div class="tags">Tech · Web Application</div>
                 <button type="button" class="more" data-project="p1">Read More →</button>
               </article>
               <article class="project">
-                <div class="num">02</div>
+                <div class="num">03</div>
                 <h3>IT Service Management</h3>
                 <p>Introduction of ITIL based IT service processes in a mid-size enterprise.</p>
                 <div class="tags">Management · IT Service Management</div>
@@ -285,39 +292,84 @@
 
         <section class="face face-project" id="project-detail" aria-label="Project detail">
           <div class="face-scroll">
-            <article class="project-panel is-active" data-project-panel="p1">
+            <article class="project-panel" data-project-panel="raone">
               <p class="kicker">Project / Tech</p>
-              <h3>Charcoal.</h3>
-              <p class="repo-line"><a class="text-link" href="https://github.com/codeHetarth/Charcoal" target="_blank" rel="noopener noreferrer">Github Repo ↗</a></p>
+              <h3>RaOne.</h3>
+              <p class="repo-line"><a class="text-link" href="https://github.com/codeHetarth/Operation-AI" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
               <div class="about-grid">
                 <div>
-                  <p>Built a full-stack, browser-based Markdown notes application as a university project at IU. Tasks, progress, and deadlines were planned and tracked in Monday.com.</p>
-                  <p>GitHub Flavored Markdown covers headings, lists, tables, task lists, links, and syntax-highlighted code blocks. Titles and content auto-save as the user types. Registered users keep notes in PostgreSQL, tied to the account. Guest mode stores notes for the browser session only.</p>
-                  <p>Accounts include registration, login, profile updates, logout, and deletion. Password reset uses time-limited email links, with optional email notifications. Export writes a local <code>.md</code> file and leaves it on the device. The layout is a notes sidebar on desktop and a drawer on mobile.</p>
+                  <h4>Technical Implementation</h4>
+                  <p>Built a Python-based macOS desktop assistant integrating local LLM inference through Ollama, persistent conversation memory, reminders, allowlisted application controls, and approved-folder file operations.</p>
+                  <p>Implemented an on-device architecture for chat, memory, file access, and reminders, with optional Groq integration restricted to explicitly requested cloud processing.</p>
+                  <p>Engineered secure tool execution via an allowlisted registry, argument validation, path traversal and symlink protection, and confirmation-based action authorization.</p>
+                  <p>Enabled voice interaction using on-device wake-word detection, WhisperKit transcription, and Piper speech synthesis, with recording, playback, and spoken-confirmation safeguards.</p>
+                  <h4>Project Management and Quality Assurance</h4>
+                  <p>Developed across three incremental releases covering conversation, tool integration, voice interaction, and reminders, backed by documented requirements, system architecture, security specifications, and acceptance criteria.</p>
+                  <p>Designed and executed 106 automated pytest test cases covering data persistence, permission boundaries, tool validation, and voice security policies using mocked dependencies and isolated temporary databases, alongside manual validation and security review using the Cloudflare Security Audit Skill.</p>
                   <div class="skills">
-                    <i>Project Management</i><i>Project Scheduling</i><i>HTML</i>
-                    <i>Cascading Style Sheets (CSS)</i><i>JavaScript</i><i>Node.js</i>
-                    <i>PostgreSQL</i><i>REST APIs</i><i>monday.com</i>
-                    <i>Web Application Development</i><i>Manual Testing</i>
+                    <i>Python</i><i>PySide6</i><i>Ollama</i><i>SQLite</i>
+                    <i>WhisperKit</i><i>Piper</i><i>openWakeWord</i>
+                    <i>Groq</i><i>pytest</i><i>macOS</i>
                   </div>
                 </div>
                 <div>
-                  <div class="subject-list"><div><b>Frontend</b><span>HTML, CSS, JavaScript, Milkdown</span></div>
-                    <div><b>Backend</b><span>Node.js, Express.js</span></div>
-                    <div><b>Database</b><span>PostgreSQL</span></div>
-                    <div><b>Server Management</b><span>Docker</span></div>
-                    <div><b>API</b><span>REST API</span></div>
-                    <div><b>Version Control</b><span>GitHub</span></div>
-                    <div><b>Project Management</b><span>Monday.com</span></div>
-                    <div><b>Code Editor</b><span>Cursor</span></div>
+                  <div class="meta-list">
+                    <div><b>When</b><span>November 2026 — Present</span></div>
+                    <div><b>Platform</b><span>macOS, Apple Silicon</span></div>
                   </div>
-                </div>  
+                  <div class="subject-list">
+                    <div><b>Language</b><span>Python</span></div>
+                    <div><b>Interface</b><span>PySide6</span></div>
+                    <div><b>Local model</b><span>Ollama, qwen2.5:3b</span></div>
+                    <div><b>Speech</b><span>WhisperKit, Piper, openWakeWord</span></div>
+                    <div><b>Memory</b><span>SQLite</span></div>
+                    <div><b>Cloud</b><span>Groq, optional</span></div>
+                    <div><b>Testing</b><span>106 automated pytest cases, Cloudflare Audit Skill</span></div>
+                  </div>
+                </div>
+              </div>
+            </article>
+            <article class="project-panel is-active" data-project-panel="p1">
+              <p class="kicker">Project / Tech</p>
+              <h3>Charcoalnotes.</h3>
+              <p class="repo-line"><a class="text-link" href="https://github.com/codeHetarth/Charcoalnotes" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
+              <p class="repo-line"><a class="text-link" href="https://charcoalnotes.onrender.com" target="_blank" rel="noopener noreferrer">Website ↗</a></p>
+              <div class="about-grid">
+                <div>
+                  <h4>Technical and SEO Implementation</h4>
+                  <p>Built a full-stack, browser-based Markdown notes application as a university project using HTML, CSS, JavaScript, Node.js, and Docker Desktop for containerised database deployment.</p>
+                  <p>Added GitHub Flavored Markdown support via Milkdown for headings, lists, tables, task lists, links, syntax-highlighted code blocks, and local <code>.md</code> file export.</p>
+                  <p>Implemented account workflows including registration, login, profile updates, logout, account deletion, session-storage guest mode, and auto-saving of note titles and content.</p>
+                  <p>Replaced static screen images with interactive HTML and CSS UI replicas to improve responsiveness, rendering efficiency, cross-resolution layout, and navigation flow.</p>
+                  <p>Prepared the public site for search and answer engines with descriptive titles, canonical URLs, a visible FAQ, structured data, robots.txt, sitemap.xml, and llms.txt. Notes, login, and account pages are marked noindex. The sitemap was submitted after the site was verified in Google Search Console.</p>
+                  <h4>Project Management and Quality Assurance</h4>
+                  <p>Planned tasks and progress on Monday.com, and ran security reviews and manual flow testing with the Cloudflare Security Audit Skill.</p>
+                  <p>Wrote Node.js API tests for auth, notes, guest isolation, reset tokens, and rate limits, and deployed the server and database on Render and Neon with a health check and production secrets.</p>
+                  <div class="skills">
+                    <i>HTML</i><i>CSS</i><i>JavaScript</i><i>Node.js</i>
+                    <i>Milkdown</i><i>PostgreSQL Database</i><i>Docker</i>
+                    <i>Neon</i><i>Render</i><i>REST APIs</i><i>Monday.com</i>
+                    <i>SEO</i><i>API Testing</i><i>Testing and Debugging</i>
+                    <i>Deployment</i>
+                  </div>
+                </div>
+                <div>
                   <div class="meta-list">
                     <div><b>School</b><span>IU International University</span></div>
                     <div><b>Connected Subject</b><span>Project: Java and Web Application</span></div>
-                    <div><b>When</b><span>July 2026 — In progress</span></div>
-                    
+                    <div><b>When</b><span>July 2026 — Present</span></div>
                   </div>
+                  <div class="subject-list">
+                    <div><b>Frontend</b><span>HTML, CSS, JavaScript, Milkdown</span></div>
+                    <div><b>Backend</b><span>Node.js</span></div>
+                    <div><b>Database</b><span>PostgreSQL, Docker Desktop</span></div>
+                    <div><b>Testing</b><span>Manual, Cloudflare Audit Skill</span></div>
+                    <div><b>Hosting</b><span>Render, Neon</span></div>
+                    <div><b>Version Control</b><span>GitHub</span></div>
+                    <div><b>Project Management</b><span>Monday.com</span></div>
+                    <div><b>Technical SEO</b><span>Google Search Console</span></div>
+                  </div>
+                </div>
               </div>
             </article>
             <article class="project-panel" data-project-panel="p2">
