@@ -267,20 +267,27 @@
             <div class="work-grid">
               <article class="project">
                 <div class="num">01</div>
+                <h3>Samsung Galaxy Tab 4</h3>
+                <p>Alpine Linux 3.24 on a 2014 tablet.</p>
+                <div class="tags">Tech · Linux</div>
+                <button type="button" class="more" data-project="tab4">Read More →</button>
+              </article>
+              <article class="project">
+                <div class="num">02</div>
                 <h3>RaOne</h3>
-                <p>Python macOS desktop assistant. November 2026 — Present.</p>
+                <p>Python macOS desktop assistant.</p>
                 <div class="tags">Tech · Desktop Application</div>
                 <button type="button" class="more" data-project="raone">Read More →</button>
               </article>
               <article class="project">
-                <div class="num">02</div>
+                <div class="num">03</div>
                 <h3>Charcoalnotes</h3>
-                <p>Full-stack Markdown notes application. July 2026 — Present.</p>
+                <p>Full-stack Markdown notes application.</p>
                 <div class="tags">Tech · Web Application</div>
                 <button type="button" class="more" data-project="p1">Read More →</button>
               </article>
               <article class="project">
-                <div class="num">03</div>
+                <div class="num">04</div>
                 <h3>IT Service Management</h3>
                 <p>Introduction of ITIL based IT service processes in a mid-size enterprise.</p>
                 <div class="tags">Management · IT Service Management</div>
@@ -292,6 +299,41 @@
 
         <section class="face face-project" id="project-detail" aria-label="Project detail">
           <div class="face-scroll">
+            <article class="project-panel" data-project-panel="tab4">
+              <p class="kicker">Project / Tech</p>
+              <h3>Samsung Galaxy Tab 4.</h3>
+              <p class="repo-line"><a class="text-link" href="https://github.com/codeHetarth/Samsung-Tab4_Alpine-Linux" target="_blank" rel="noopener noreferrer">GitHub ↗</a></p>
+              <div class="about-grid">
+                <div>
+                  <h4>Technical Implementation</h4>
+                  <p>Installed Alpine Linux 3.24 on a 2014 tablet (SM-T231, Android 4.4.2, Dega3g, 32-bit ARM (<code>armeabi-v7a</code>)) that no longer supports current Android tools.</p>
+                  <p>Kept Android intact while running Linux alongside it to provide a command-line environment and modern packages, and configured MovieBox to resolve streams via terminal and hand playback to VLC.</p>
+                  <h4>Problem and Resolution Management</h4>
+                  <p>Since Termux does not run on Android versions below 5.0, used AnLinux/Another Term with a compatible PRoot build.</p>
+                  <p>Prepared Alpine on a computer and transferred it via USB, and cross-compiled the Rust-based MovieBox client on the computer for the tablet’s 32-bit ARM (<code>armeabi-v7a</code>) architecture.</p>
+                  <p>Worked around PRoot and Android linker conflicts when launching VLC by writing stream URLs to a shared directory for an external helper to open in VLC, routing header-protected streams through a local proxy, and using 720p H.264 playback with hardware acceleration disabled due to chip limitations on 1080p/4K and newer codecs.</p>
+                  <h4>Result</h4>
+                  <p>On Another Term, one terminal opens the Alpine shell and another opens MovieBox and plays the video in VLC, including subtitles.</p>
+                  <div class="skills">
+                    <i>Alpine Linux</i><i>Android</i><i>32-bit ARM</i><i>armeabi-v7a</i><i>PRoot</i>
+                    <i>Rust</i><i>VLC</i><i>MovieBox</i><i>Another Term</i>
+                  </div>
+                </div>
+                <div>
+                  <div class="meta-list">
+                    <div><b>When</b><span>December 2026</span></div>
+                    <div><b>Device</b><span>SM-T231, Dega3g</span></div>
+                  </div>
+                  <div class="subject-list">
+                    <div><b>System</b><span>Alpine Linux 3.24</span></div>
+                    <div><b>Host</b><span>Android 4.4.2, 32-bit ARM</span></div>
+                    <div><b>Environment</b><span>Another Term, PRoot</span></div>
+                    <div><b>Playback</b><span>MovieBox, VLC</span></div>
+                    <div><b>Build</b><span>Rust, armeabi-v7a</span></div>
+                  </div>
+                </div>
+              </div>
+            </article>
             <article class="project-panel" data-project-panel="raone">
               <p class="kicker">Project / Tech</p>
               <h3>RaOne.</h3>
@@ -309,7 +351,7 @@
                   <div class="skills">
                     <i>Python</i><i>PySide6</i><i>Ollama</i><i>SQLite</i>
                     <i>WhisperKit</i><i>Piper</i><i>openWakeWord</i>
-                    <i>Groq</i><i>pytest</i><i>macOS</i>
+                    <i>Groq</i><i>pytest</i><i>mac OS</i>
                   </div>
                 </div>
                 <div>
